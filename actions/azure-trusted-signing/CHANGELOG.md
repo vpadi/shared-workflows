@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/grafana/shared-workflows/compare/azure-trusted-signing/v1.0.2...azure-trusted-signing/v1.0.3) (2026-05-22)
+
+
+### 🔧 Miscellaneous Chores
+
+* **deps:** update dependency sign to 0.9.1-beta.26227.3 ([#1916](https://github.com/grafana/shared-workflows/issues/1916)) ([4433c21](https://github.com/grafana/shared-workflows/commit/4433c21b3de16479cbc055126680ca18acdc5c80))
+
 ## [1.0.2](https://github.com/grafana/shared-workflows/compare/azure-trusted-signing/v1.0.1...azure-trusted-signing/v1.0.2) (2026-05-04)
 
 
